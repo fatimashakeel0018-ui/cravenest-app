@@ -1,0 +1,69 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7E8"/>
+      <stop offset="1" stop-color="#F2E4CE"/>
+    </linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#F4A261"/>
+      <stop offset="0.55" stop-color="#A6653A"/>
+      <stop offset="1" stop-color="#4A2A17"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Warm sunlight arc & teal linen accent -->
+  <path d="M530 0H800V600H480C510 420 500 180 530 0Z" fill="#123C3A" fill-opacity="0.1"/>
+  <path d="M575 30C635 160 660 390 615 585L790 600V0L575 30Z" fill="#123C3A" fill-opacity="0.9"/>
+  <path d="M605 40C655 165 675 385 635 580" stroke="#F4A261" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Soft shadows -->
+  <ellipse cx="325" cy="430" rx="185" ry="42" fill="#123C3A" fill-opacity="0.12"/>
+  <ellipse cx="520" cy="435" rx="74" ry="20" fill="#123C3A" fill-opacity="0.18"/>
+  <!-- Matte cream stoneware plate -->
+  <ellipse cx="315" cy="405" rx="178" ry="48" fill="#FAF4E8" stroke="#DED2BC" stroke-width="3"/>
+  <ellipse cx="315" cy="396" rx="132" ry="30" fill="#F0E5D1"/>
+  <!-- Rich fudge brownie stack -->
+  <g transform="translate(205, 295)">
+    <rect x="0" y="34" width="136" height="68" rx="10" fill="#3B2314"/>
+    <rect x="0" y="26" width="136" height="22" rx="8" fill="#5A3722"/>
+    <rect x="18" y="31" width="100" height="6" rx="3" fill="#7D4E32" fill-opacity="0.65"/>
+    <path d="M10 38C45 48 92 32 126 42" stroke="#28160C" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Second tilted brownie square -->
+  <g transform="translate(275, 250) rotate(8)">
+    <rect x="0" y="24" width="118" height="58" rx="10" fill="#472B19"/>
+    <rect x="0" y="16" width="118" height="22" rx="8" fill="#6B4229"/>
+    <circle cx="34" cy="24" r="4" fill="#9BB678"/>
+    <circle cx="72" cy="22" r="3.5" fill="#9BB678"/>
+    <circle cx="52" cy="29" r="3" fill="#F4A261"/>
+  </g>
+  <!-- Pistachio baklava diamonds -->
+  <g transform="translate(360, 345)">
+    <path d="M0 30L46 6L92 30L46 54L0 30Z" fill="#E3B363"/>
+    <path d="M0 30L46 54V72L0 48V30Z" fill="#B87E32"/>
+    <path d="M92 30L46 54V72L92 48V30Z" fill="#9C6825"/>
+    <ellipse cx="46" cy="30" rx="16" ry="7" fill="#7F9F58"/>
+  </g>
+  <!-- Tall iced caramel latte glass -->
+  <g transform="translate(465, 165)">
+    <rect x="6" y="34" width="98" height="226" rx="16" fill="#FFFFFF" fill-opacity="0.88" stroke="#E5DAC5" stroke-width="3"/>
+    <rect x="14" y="64" width="82" height="186" rx="10" fill="url(#coffee)"/>
+    <!-- Milk swirl waves -->
+    <path d="M14 140C38 118 64 166 96 135V240C96 245.5 91.5 250 86 250H24C18.5 250 14 245.5 14 240V140Z" fill="#FFF7E8" fill-opacity="0.72"/>
+    <path d="M14 195C42 178 68 208 96 184V240C96 245.5 91.5 250 86 250H24C18.5 250 14 245.5 14 240V195Z" fill="#7D4927" fill-opacity="0.58"/>
+    <!-- Velvet foam top -->
+    <rect x="14" y="42" width="82" height="32" rx="10" fill="#FFFBF2"/>
+    <!-- Caramel drizzle -->
+    <path d="M26 52C36 62 46 46 56 58C66 70 76 48 86 58" stroke="#E58D45" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Ice cubes -->
+    <rect x="26" y="82" width="24" height="22" rx="5" fill="#FFFFFF" fill-opacity="0.5" transform="rotate(-10 26 82)"/>
+    <rect x="58" y="96" width="24" height="22" rx="5" fill="#FFFFFF" fill-opacity="0.45" transform="rotate(12 58 96)"/>
+    <!-- Straw -->
+    <rect x="64" y="-32" width="10" height="210" rx="5" fill="#123C3A" transform="rotate(7 64 -32)"/>
+  </g>
+  <!-- Scattered cocoa dust & warm orange accent dots -->
+  <circle cx="178" cy="410" r="3" fill="#5A3722" fill-opacity="0.4"/>
+  <circle cx="192" cy="422" r="2.5" fill="#5A3722" fill-opacity="0.35"/>
+  <circle cx="430" cy="424" r="3" fill="#9BB678" fill-opacity="0.7"/>
+  <circle cx="152" cy="140" r="26" fill="#F4A261" fill-opacity="0.22"/>
+  <circle cx="152" cy="140" r="10" fill="#F4A261" fill-opacity="0.55"/>
+</svg>

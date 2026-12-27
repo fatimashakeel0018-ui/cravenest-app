@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-teal-deep: #123C3A;
+  --color-teal-dark: #0D2D2B;
+  --color-teal-soft: #1D5552;
+  --color-orange-warm: #F4A261;
+  --color-orange-deep: #E58D45;
+  --color-cream: #FFF7E8;
+  --color-cream-dark: #F7ECDA;
+  --color-neutral-soft: #E8EDE8;
+  --color-neutral-border: #D6DFD8;
+  --color-ink: #293B36;
+  --color-ink-muted: #556962;
+
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+
+  --shadow-soft: 0 10px 30px -12px rgba(18, 60, 58, 0.14);
+  --shadow-card: 0 6px 20px -10px rgba(18, 60, 58, 0.12);
+  --shadow-float: 0 18px 40px -16px rgba(18, 60, 58, 0.22);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FFF7E8;
+  color: #293B36;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+/* Custom subtle scrollbars for horizontal category ribbons */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.35s ease-out both;
+}
